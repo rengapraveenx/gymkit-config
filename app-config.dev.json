@@ -1,4 +1,8 @@
 {
   "schema": 1,
-  "android": { "min_version_code": 0, "message": "", "updated_at": "2026-12-03" }
+  "android": {
+    "min_version_code": 5,
+    "message": "Test: please update to keep your data safe.",
+    "updated_at": "2026-12-03"
+  }
 }
